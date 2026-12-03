@@ -1,0 +1,4 @@
+# Third-party runtime dependency (everything else is the Python standard library).
+numpy>=1.26
+# Test-only dependency.
+pytest==9.2.0
