@@ -39,8 +39,8 @@ warp's bilinear resampling softens ink edges by ~1 px):
  straight: PASS   corner err   0.0px  ink recall 1.000  precision 1.000  skew   0.0deg  sharpness 1721 -> 2494
   rotated: PASS   corner err   3.5px  ink recall 0.999  precision 0.983  skew  12.6deg  sharpness 1787 -> 2582
    tilted: PASS   corner err   4.7px  ink recall 0.997  precision 0.927  skew  -7.1deg  sharpness 1446 -> 2030
-   shadow: PASS   corner err   1.1px  ink recall 1.000  precision 0.000  skew   1.5deg  sharpness 1058 -> 1422
-      dim: PASS   corner err   1.2px  ink recall 1.000  precision 0.993  skew   3.0deg  sharpness 623 -> 1949
+   shadow: PASS   corner err   1.1px  ink recall 1.000  precision 1.000  skew   1.5deg  sharpness 1058 -> 1422
+      dim: PASS   corner err   1.2px  ink recall 1.000  precision 0.993  skew   3.0deg  sharpness  623 -> 1949
 
 5/5 scenes PASS; worst corner error 4.7px, mean ink recall 0.999
 ```
