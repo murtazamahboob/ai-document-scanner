@@ -34,8 +34,6 @@ def test_scan_dim_scene_still_passes():
 
 def test_batch_and_summary():
     scenes = [make_scene(n) for n in scene_names()]
-
-
     results = batch_scan(scenes)
     summary = summarise(results)
     assert summary["scenes"] == 5
