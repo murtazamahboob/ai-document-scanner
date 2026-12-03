@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-document-scanner"
+version = "1.0.0"
+description = "Offline AI document scanner: find the page in a photo, rectify the perspective, remove shadows and binarise the text — pure NumPy, no model, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.26"]
+
+[project.scripts]
+docscan = "docscan.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
